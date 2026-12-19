@@ -11,8 +11,8 @@ using namespace std;
 void printHelp() {
     cout << "Запуск: ./calculator -o ОПЕРАЦИЯ ЧИСЛА\n"
          << "Ключ операции: -o или --operation\n"
-         << "  mean    среднее арифметическое\n"
-         << "  median  медиана\n"
+         << "mean    среднее арифметическое\n"
+         << "median  медиана\n"
          << "Введите от 6 до 8 чисел через пробел.\n"
          << "Пример: ./calculator -o mean 1 2 3 4 5 6\n";
 }
